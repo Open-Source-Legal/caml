@@ -4,6 +4,13 @@
   "type": "module",
   "description": "React renderer for CAML (Corpus Article Markup Language) articles",
   "license": "MIT",
+  "keywords": [
+    "caml",
+    "markdown",
+    "react",
+    "legal",
+    "legaltech"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Open-Source-Legal/caml.git",
